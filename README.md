@@ -2,16 +2,16 @@
   
 This repo contains 2 folders:
 - tutorial: &emsp;&emsp;Contains notebooks to learn about Tangent.
-- examples: &emsp;&emsp;Contains notebooks to apply Tangent in different example use cases.
+- examples: &emsp;Contains notebooks to apply Tangent in different example use cases.
 
 In this overview you will find the Tutorial notebooks that will guide you through the use of Tangent and all its capabilities.
 - ___General:___
   - __101 Introduction__:  
 &emsp;Learn about Tangent and get started with this tutorial.
   - __102 Endpoints__:  
-&emsp;Learn which classes and functions exist in the Python package and find example configurations.  The endpoint functions communicate directly with the API endpoints.
+&emsp;Learn which classes and functions exist in the Python package and find example configurations. The endpoint functions communicate directly with the API endpoints.
   - __103 Controllers__:  
-&emsp;Learn which classes and functions exist in the Python package and find example configurations.  These higher level functions leverage the endpoint functions and provide a more user friendly way of using Tangent in Python.
+&emsp;Learn which classes and functions exist in the Python package and find example configurations. These higher level functions leverage the endpoint functions and provide a more user friendly way of using Tangent in Python.
 - ___Examples:___
   - __201 Forecasting__:  
 &emsp;Try out this template to build a Tangent Forecasting model with example data.
@@ -31,6 +31,11 @@ In this overview you will find the Tutorial notebooks that will guide you throug
 &emsp;A minimalistic example for anomaly detection with Tangent that can be used to create production pipelines.
   - __403 Production Autoforecast__:  
 &emsp;A minimalistic example for autoforecasting with Tangent that can be used to create production pipelines.
+- ___Capabilities:___
+  - __501 Backtesting__:  
+&emsp;Learn about the different ways to accurately backtest with Tangent.
+  - __502 Root Cause Analysis__:  
+&emsp;Learn to interpret the results of Tangent using Root Cause Analysis.
 
 Here you will find all the available examples.
   - __Electricity Price Forecasting__:  
